@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-06T06:19:25.137530",
+  "packages": [
+    {
+      "exam": "JEE_Main",
+      "year": "2020",
+      "session": "Sept_Evening",
+      "paper_name": "JEE_Main_2020_(Online)_2nd_September_Evening_Slot_Question_Paper_with_Answer_Key",
+      "zip_path": "JEE_Main/2020/JEE_Main_2020_Sept_Evening.zip",
+      "zip_size_kb": 3078,
+      "question_count": 42
+    },
+    {
+      "exam": "JEE_Main",
+      "year": "2020",
+      "session": "Sept_Morning",
+      "paper_name": "JEE_Main_2020_(Online)_2nd_September_Morning_Slot_Question_Paper_with_Answer_Key",
+      "zip_path": "JEE_Main/2020/JEE_Main_2020_Sept_Morning.zip",
+      "zip_size_kb": 3439,
+      "question_count": 1
+    }
+  ],
+  "by_exam": {
+    "JEE_Main": {
+      "2020": 2
+    }
+  },
+  "total_packages": 2
+}
