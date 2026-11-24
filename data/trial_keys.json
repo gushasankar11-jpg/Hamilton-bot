@@ -1,0 +1,38 @@
+{
+  "TRIAL-XJVCZ1": {
+    "expires_at": "2026-11-13T07:59:27.619201",
+    "used_by": null,
+    "generated_for": 5586609986,
+    "is_used": false
+  },
+  "TRIAL-JQB3CR": {
+    "expires_at": "2026-11-14T11:47:34.345208",
+    "used_by": null,
+    "generated_for": 7591846553,
+    "is_used": false
+  },
+  "TRIAL-ENKPUL": {
+    "expires_at": "2026-11-17T07:02:29.384229",
+    "used_by": null,
+    "generated_for": 7579136493,
+    "is_used": false
+  },
+  "TRIAL-CJYF79": {
+    "expires_at": "2026-11-19T05:53:27.036474",
+    "used_by": null,
+    "generated_for": 502031209,
+    "is_used": false
+  },
+  "TRIAL-50J82B": {
+    "expires_at": "2026-11-19T22:36:51.872428",
+    "used_by": null,
+    "generated_for": -1003937651237,
+    "is_used": false
+  },
+  "TRIAL-DJLPEJ": {
+    "expires_at": "2026-11-29T21:26:04.498659",
+    "used_by": null,
+    "generated_for": 8897258481,
+    "is_used": false
+  }
+}

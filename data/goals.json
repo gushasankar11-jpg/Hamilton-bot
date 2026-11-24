@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "section": "Exam Center: Flow & 0 Bug",
+    "file": "bot_chunks/c04_exam.py",
+    "task": "Fix the 'Flow' button freezing, fix the '0 rupees total' bug when loading PYQs, and ensure the floating timer works properly without crashing.",
+    "completed": true
+  },
+  {
+    "id": 2,
+    "section": "Exam Center: 9-Type System",
+    "file": "bot_chunks/c04_exam.py",
+    "task": "Ensure all 9 question types (MCQ, Numerical, Matrix, Match, Assertion, etc) integrate perfectly with the PYQ images and display the correct option buttons.",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "section": "Exam Center: 6/10 Rule & AI Prompt",
+    "file": "bot_chunks/c04_exam.py",
+    "task": "Implement the 6/10 rule (serve 6 PYQs and 4 AI questions in practice mode). Also update the AI solution prompt to output the 5-part solution (Process, Angle, Shortcut, Generalize, Formula).",
+    "completed": true
+  },
+  {
+    "id": 4,
+    "section": "Planner: File Uploads & Output",
+    "file": "bot_chunks/c50_planner.py",
+    "task": "Fix the Vision AI reading of Q25/Q26 (Teaching/Exam schedule files). Ensure the final output sends exactly 3 explanation messages followed by 2 separate MD files (Daily & Master).",
+    "completed": true
+  },
+  {
+    "id": 5,
+    "section": "Planner: Notifications",
+    "file": "bot_chunks/c50_planner.py",
+    "task": "Fix the background notification worker to send Wake up, Meal time, and Study time alerts based on the user's plan, and ensure they start immediately.",
+    "completed": true
+  },
+  {
+    "id": 6,
+    "section": "Admin Panel: API Countdown & SubAdmins",
+    "file": "bot_chunks/c30b_admin.py",
+    "task": "Fix the Sub-admin device list to be read-only. Add the live API key countdown showing remaining Groq/Gemini requests. Fix the 5-minute auto-delete for the admin panel messages.",
+    "completed": true
+  },
+  {
+    "id": 7,
+    "section": "Health Dashboard: Hierarchy",
+    "file": "bot_chunks/c03.py",
+    "task": "Fix the Health Dashboard UI to show a proper Subject -> Chapter -> Subtopic hierarchy. Calculate and display rank prediction based on this health data.",
+    "completed": true
+  },
+  {
+    "id": 8,
+    "section": "Short Notes PDF Fix",
+    "file": "bot_chunks/c26.py",
+    "task": "Fix the empty PDF generation for Short Notes. Ensure the content layout is upgraded and diagrams/images are embedded correctly without breaking.",
+    "completed": false
+  },
+  {
+    "id": 9,
+    "section": "Prediction Bug Fix",
+    "file": "bot_chunks/c21.py",
+    "task": "Fix the prediction bug where the bot says '30/90' instead of '30/300' for JEE Main. Ensure it calculates out of the correct maximum marks based on the exam.",
+    "completed": false
+  },
+  {
+    "id": 10,
+    "section": "Profanity Filter",
+    "file": "bot_chunks/c09.py",
+    "task": "Implement a strict profanity filter to block 18+ words for 24 hours. Do not trigger strikes for legitimate study questions containing partial matches.",
+    "completed": false
+  },
+  {
+    "id": 11,
+    "section": "Leaderboard & Ranking",
+    "file": "bot_chunks/c21.py",
+    "task": "Update the leaderboard to rank users based on their health score and remove the 20-test minimum rule. Allow ranking from the very first test.",
+    "completed": false
+  }
+]

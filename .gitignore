@@ -1,0 +1,50 @@
+# ═══ EVERYTHING EXCEPT PURE CODE ═══
+
+# ── Heavy assets ──
+pyq_images/
+pyq_pdfs/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.zip
+*.tar.gz
+*.7z
+
+# ── Compiled bot (rebuilt from bot_chunks/) ──
+bot.py
+bot.py.new
+bot.log
+*.log
+
+# ── Python caches ──
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# ── User data / SECRETS ──
+profiles/
+admin_config.json
+lifetime_stats.json
+*.session
+*.token
+.env
+api_keys.txt
+
+# ── Backups & temp ──
+backup_agent_*/
+backup*/
+.git_old_backup/
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
