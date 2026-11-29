@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-27",
   "blocks": [
     {
       "idx": 0,
@@ -9,13 +9,13 @@
       "type": "wake",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "05:00",
+      "nagged_at": "05:15",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13169,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 1,
@@ -25,13 +25,13 @@
       "type": "hygiene",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "05:10",
+      "nagged_at": "05:25",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13170,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 2,
@@ -41,13 +41,13 @@
       "type": "other",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "05:20",
+      "nagged_at": "05:35",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13172,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 3,
@@ -57,13 +57,13 @@
       "type": "theory",
       "subject": "Maths",
       "chapter": "Limits",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "05:30",
+      "nagged_at": "05:45",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13174,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 4,
@@ -73,13 +73,13 @@
       "type": "break",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "05:55",
+      "nagged_at": "06:20",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13177,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 5,
@@ -89,13 +89,13 @@
       "type": "theory",
       "subject": "Maths",
       "chapter": "Differentiation",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "06:00",
+      "nagged_at": "06:20",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13178,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 6,
@@ -105,13 +105,13 @@
       "type": "break",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "06:25",
+      "nagged_at": "06:40",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13181,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 7,
@@ -121,13 +121,13 @@
       "type": "pyq",
       "subject": "Maths",
       "chapter": "Limits",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "06:30",
+      "nagged_at": "06:45",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13182,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 8,
@@ -137,13 +137,13 @@
       "type": "break",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "06:55",
+      "nagged_at": "07:10",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13185,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 9,
@@ -153,13 +153,13 @@
       "type": "revision",
       "subject": "Maths",
       "chapter": "Limits/Differentiation",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "07:05",
+      "nagged_at": "07:20",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13186,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 10,
@@ -169,13 +169,13 @@
       "type": "other",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "07:20",
+      "nagged_at": "07:35",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13189,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 11,
@@ -185,13 +185,13 @@
       "type": "breakfast",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "07:30",
+      "nagged_at": "07:45",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13190,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 12,
@@ -201,13 +201,13 @@
       "type": "travel",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "07:45",
+      "nagged_at": "08:00",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13193,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 13,
@@ -217,13 +217,13 @@
       "type": "college",
       "subject": "",
       "chapter": "",
-      "status": "missed",
-      "notified_at": null,
-      "nagged_at": null,
+      "status": "pending",
+      "notified_at": "08:00",
+      "nagged_at": "08:15",
       "snooze_until": null,
-      "msg_id": null,
+      "msg_id": 13195,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 14,
@@ -233,13 +233,13 @@
       "type": "travel",
       "subject": "",
       "chapter": "",
-      "status": "missed",
+      "status": "pending",
       "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
       "msg_id": null,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 15,
@@ -249,13 +249,13 @@
       "type": "dinner",
       "subject": "",
       "chapter": "",
-      "status": "missed",
+      "status": "pending",
       "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
       "msg_id": null,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 16,
@@ -265,13 +265,13 @@
       "type": "theory",
       "subject": "Chemistry",
       "chapter": "Organic Basics",
-      "status": "missed",
+      "status": "pending",
       "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
       "msg_id": null,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 17,
@@ -281,13 +281,13 @@
       "type": "break",
       "subject": "",
       "chapter": "",
-      "status": "missed",
+      "status": "pending",
       "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
       "msg_id": null,
       "done_at": null,
-      "missed_at": "21:25"
+      "missed_at": null
     },
     {
       "idx": 18,
@@ -297,13 +297,13 @@
       "type": "theory",
       "subject": "Physics",
       "chapter": "Mechanics",
-      "status": "done",
+      "status": "pending",
       "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
       "msg_id": null,
-      "done_at": "21:27",
-      "missed_at": "21:25"
+      "done_at": null,
+      "missed_at": null
     },
     {
       "idx": 19,
@@ -314,10 +314,10 @@
       "subject": "",
       "chapter": "",
       "status": "pending",
-      "notified_at": "21:26",
-      "nagged_at": "21:41",
+      "notified_at": null,
+      "nagged_at": null,
       "snooze_until": null,
-      "msg_id": 13036,
+      "msg_id": null,
       "done_at": null,
       "missed_at": null
     },
@@ -329,12 +329,12 @@
       "type": "pyq",
       "subject": "Physics",
       "chapter": "Mechanics",
-      "status": "done",
-      "notified_at": "21:26",
+      "status": "pending",
+      "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
-      "msg_id": 13037,
-      "done_at": "21:27",
+      "msg_id": null,
+      "done_at": null,
       "missed_at": null
     },
     {
@@ -346,10 +346,10 @@
       "subject": "",
       "chapter": "",
       "status": "pending",
-      "notified_at": "21:35",
+      "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
-      "msg_id": 13071,
+      "msg_id": null,
       "done_at": null,
       "missed_at": null
     },
@@ -362,10 +362,10 @@
       "subject": "All",
       "chapter": "Summary",
       "status": "pending",
-      "notified_at": "21:40",
+      "notified_at": null,
       "nagged_at": null,
       "snooze_until": null,
-      "msg_id": 13073,
+      "msg_id": null,
       "done_at": null,
       "missed_at": null
     },

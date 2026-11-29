@@ -34,5 +34,17 @@
     "used_by": null,
     "generated_for": 8897258481,
     "is_used": false
+  },
+  "TRIAL-MHK5HF": {
+    "expires_at": "2026-11-30T05:28:05.147545",
+    "used_by": null,
+    "generated_for": 8857708587,
+    "is_used": false
+  },
+  "TRIAL-UVRP11": {
+    "expires_at": "2026-12-02T11:04:46.220462",
+    "used_by": null,
+    "generated_for": 5262788530,
+    "is_used": false
   }
 }

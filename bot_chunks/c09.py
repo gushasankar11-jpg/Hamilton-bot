@@ -553,7 +553,7 @@ def free_text_handler(message):
     if message.text and message.text.strip().startswith("HK-AI-"):
         try:
             import json, os
-            from c01 import load_profile, save_profile
+            # BUGFIX-SHADOWING: from c01 import load_profile, save_profile
             uid = message.chat.id
             text = message.text.strip()
             
